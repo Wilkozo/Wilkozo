@@ -12,8 +12,6 @@
 
 
 
-## If you require anymore infomation don't hesitate to contact me.
-
 ## Regards - R
 
 -->
